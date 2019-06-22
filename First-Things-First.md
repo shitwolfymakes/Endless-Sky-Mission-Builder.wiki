@@ -22,4 +22,9 @@ To modify the file in various ways, click one of the buttons:
 * Compile Mission - Saves the data the user has entered into the active mission, then displays what the formatted text will look like in the [mission frame](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/wiki/First-Things-First#3-the-mission-frame)
 * Help - Links to the Endless Sky "Creating Missions" wiki page
 ### 2. The center frame
+The center frame is where the most user interaction takes place. From here, we can pick which top level fields our mission will have.
+
+TODO: add images after Beta 3 GUI rewrite
+
+IMPORTANT: You cannot edit any of the fields until you activate the checkbox that corresponds to the field. This tells the compiler to use the data you enter.
 ### 3. The mission frame
