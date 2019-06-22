@@ -1,7 +1,7 @@
 On this page are links to each page in the rest of the documentation
 
 ## So you want to...
-* Use ESMB for the first time
+* [Use ESMB for the first time](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/wiki/First-Things-First)
 
 ### Make a mission
 * Make a cargo mission
