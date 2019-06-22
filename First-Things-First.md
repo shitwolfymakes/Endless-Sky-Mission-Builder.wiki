@@ -16,5 +16,10 @@ To select the mission you want to work on, click the dropdown menu:
 
 To modify the file in various ways, click one of the buttons:
 ![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/indev/docs/images/OptionFrame.png)
+New Mission - Creates a new mission, and makes that the active mission
+Save Mission File - Saves all missions to a single file, the file can then be added to a plugin to test in-game
+Open Mission File - Opens a mission file for editing
+Compile Mission - Saves the data the user has entered into the active mission, then displays what the formatted text will look like in the [mission frame](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/wiki/First-Things-First#3-the-mission-frame)
+Help - Links to the Endless Sky "Creating Missions" wiki page
 ### 2. The center frame
 ### 3. The mission frame
