@@ -1,4 +1,3 @@
-# Welcome to the ESMB wiki! 
 On this page are links to each page in the rest of the documentation
 
 ## So you want to...
