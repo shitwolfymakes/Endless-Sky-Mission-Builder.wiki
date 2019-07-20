@@ -3,19 +3,19 @@ First off, thank you so much for taking the time to use ESMB. I made this becaus
 # Application Layout
 
 When you first open the application, you will see this screen:
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/indev/docs/images/ESMB_Main_Menu.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/ESMB_Main_Menu.png)
 
 ESMB is broken up into 3 main sections
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/indev/docs/images/ESMB_MM_Breakdown.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/ESMB_MM_Breakdown.png)
 
 ### 1. The option frame
 The option frame contains a few important pieces of functionality
 
 To select the mission you want to work on, click the dropdown menu:
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/indev/docs/images/MissionSelector.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/MissionSelector.png)
 
 To modify the file in various ways, click one of the buttons:
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/indev/docs/images/OptionFrame.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/OptionFrame.png)
 * New Mission - Creates a new mission, and makes that the active mission
 * Save Mission File - Saves all missions to a single file, the file can then be added to a plugin to test in-game
 * Open Mission File - Opens a mission file for editing
@@ -23,8 +23,6 @@ To modify the file in various ways, click one of the buttons:
 * Help - Links to the Endless Sky "Creating Missions" wiki page
 ### 2. The center frame
 The center frame is where the most user interaction takes place. From here, we can pick which top level fields our mission will have.
-
-TODO: add images after Beta 3 GUI rewrite
 
 IMPORTANT: You cannot edit any of the fields until you activate the checkbox that corresponds to the field. This tells the compiler to use the data you enter.
 ### 3. The mission frame
