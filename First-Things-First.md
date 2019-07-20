@@ -6,7 +6,7 @@ When you first open the application, you will see this screen:
 ![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/ESMB_Main_Menu.png)
 
 ESMB is broken up into 3 main sections
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/ESMB_MM_Breakdown.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/ESMB_MM_Breakdown.png)
 
 ### 1. The option frame
 The option frame contains a few important pieces of functionality
