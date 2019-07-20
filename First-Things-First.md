@@ -12,10 +12,10 @@ ESMB is broken up into 3 main sections
 The option frame contains a few important pieces of functionality
 
 To select the mission you want to work on, click the dropdown menu:
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/MissionSelector.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/MissionSelector.png)
 
 To modify the file in various ways, click one of the buttons:
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/OptionFrame.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/OptionFrame.png)
 * New Mission - Creates a new mission, and makes that the active mission
 * Save Mission File - Saves all missions to a single file, the file can then be added to a plugin to test in-game
 * Open Mission File - Opens a mission file for editing
