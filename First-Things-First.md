@@ -3,7 +3,7 @@ First off, thank you so much for taking the time to use ESMB. I made this becaus
 # Application Layout
 
 When you first open the application, you will see this screen:
-![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/ESMB_Main_Menu.png)
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/ESMB_Main_Menu.png)
 
 ESMB is broken up into 3 main sections
 ![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/tree/master/docs/images/ESMB_MM_Breakdown.png)
