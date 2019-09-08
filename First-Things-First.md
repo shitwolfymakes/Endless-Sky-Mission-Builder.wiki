@@ -24,5 +24,9 @@ To modify the file in various ways, click one of the buttons:
 ### 2. The center frame
 The center frame is where the most user interaction takes place. From here, we can pick which top level fields our mission will have.
 
-IMPORTANT: You cannot edit any of the fields until you activate the checkbox that corresponds to the field. This tells the compiler to use the data you enter.
+`IMPORTANT: You cannot edit any of the fields until you activate the checkbox that corresponds to the field. This tells the compiler to use the data you enter.`
+
+
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/CenterFrame.png)
+
 ### 3. The mission frame
