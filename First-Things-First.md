@@ -30,3 +30,11 @@ The center frame is where the most user interaction takes place. From here, we c
 ![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/CenterFrame.png)
 
 ### 3. The mission frame
+
+The mission frame is where ESMB displays a preview of what the output will look like. Upon opening ESMB, you will see a welcome page with some useful notes.
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/DefaultMissionFrame.png)
+
+After you've opened, compiled, or saved a file, the mission frame will update. It will display the formatted text of whatever mission you are currently working on. There is no way to interact with the mission frame, it is only a display.
+
+Example:
+![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/MissionFrame.png)
