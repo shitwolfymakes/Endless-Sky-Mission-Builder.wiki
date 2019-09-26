@@ -5,7 +5,11 @@ First off, thank you so much for taking the time to use ESMB. I made this becaus
 When you first open the application, you will see this screen:
 ![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/ESMB_Main_Menu.png)
 
-ESMB is broken up into 3 main sections
+ESMB is broken up into 3 main sections:
+1. The [option frame](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/wiki/First-Things-First#1-the-option-frame)
+2. The [center frame](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/wiki/First-Things-First#1-the-center-frame)
+3. The [mission frame](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/wiki/First-Things-First#1-the-misison-frame)
+
 ![](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder/blob/master/docs/images/ESMB_MM_Breakdown.png)
 
 ### 1. The option frame
